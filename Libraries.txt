@@ -1,0 +1,5 @@
+PyQt5 (For Gui)
+Pandas (For File Handling)
+NumPy (For Future Use)
+MySql-Connector (To Connect Program With Database)
+Matplotlib (For Graphical Representation)
